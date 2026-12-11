@@ -1,116 +1,37 @@
-# SQL for Data Science 🗄️
 
-Welcome to my SQL learning journey as part of my 100 Days of Data Science challenge.
+# Day 04 - Python Loops
 
-SQL (Structured Query Language) is used to store, retrieve, manage, and analyze data in relational databases.
+## What I Learned
 
-My goal is to develop strong SQL skills for Data Analyst and Data Science roles.
+1. What are loops?
+2. For loops
+3. While loops
+4. Range function
+5. Looping through lists
+6. Break statement
+7. Continue statement
+8. Pass statement
+9. Nested loops
+10. List comprehension
 
-## 🎯 Learning Objectives
+## Important Concepts
 
-- Understand relational databases.
-- Write SQL queries to retrieve data.
-- Filter and sort records.
-- Perform data aggregation.
-- Join multiple tables.
-- Analyze real-world datasets.
-- Solve SQL interview questions.
+- for
+- while
+- range()
+- break
+- continue
+- pass
+- enumerate()
 
-## 📚 Topics Covered
+## Data Science Applications
 
-### 1. SQL Fundamentals
-- Introduction to SQL
-- Database and Tables
-- SELECT Statement
-- DISTINCT
-- WHERE Clause
-- ORDER BY
-- LIMIT
+- Processing datasets
+- Iterating through records
+- Filtering data
+- Calculating totals and averages
+- Automating repetitive tasks
 
-### 2. SQL Operators
-- Arithmetic Operators
-- Comparison Operators
-- Logical Operators (AND, OR, NOT)
-- IN and BETWEEN
-- LIKE and Wildcards
+## Next Day
 
-### 3. SQL Functions
-- COUNT()
-- SUM()
-- AVG()
-- MIN()
-- MAX()
-- UPPER() and LOWER()
-- LENGTH()
-- ROUND()
-
-### 4. SQL Grouping
-- GROUP BY
-- HAVING
-- Aggregate Functions
-
-### 5. SQL Joins
-- INNER JOIN
-- LEFT JOIN
-- RIGHT JOIN
-- FULL OUTER JOIN
-- SELF JOIN
-- CROSS JOIN
-
-### 6. Advanced SQL
-- Subqueries
-- CTEs
-- CASE Statements
-- UNION and UNION ALL
-- Window Functions
-- ROW_NUMBER()
-- RANK()
-- DENSE_RANK()
-- LEAD() and LAG()
-
-### 7. Database Concepts
-- Primary Key
-- Foreign Key
-- Constraints
-- Normalization
-- Indexes
-- Views
-
-## 🛠️ Tools
-
-- MySQL
-- MySQL Workbench
-- PostgreSQL
-- SQLite
-
-## 📂 Practice Structure
-
-```text
-04-SQL/
-│
-├── README.md
-├── Basics/
-├── Filtering/
-├── Functions/
-├── Joins/
-├── Grouping/
-├── Subqueries/
-├── CTEs/
-├── Window-Functions/
-└── SQL-Projects/
-```
-
-## 💻 Practical Projects
-
-I will practice SQL using real-world datasets and solve business problems such as:
-
-- Customer Analysis
-- Sales Analysis
-- Employee Database Analysis
-- E-commerce Data Analysis
-
-## 🎯 Career Goal
-
-Build strong SQL query-writing and data analysis skills to become job-ready for Data Analyst and Data Science opportunities.
-
-**Learning every day. Improving every query. 🚀**
+Python Functions.
