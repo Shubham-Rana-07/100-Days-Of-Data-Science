@@ -6,7 +6,7 @@ NumPy (Numerical Python) is a Python library used for numerical computing, mathe
 
 My goal is to develop strong NumPy skills for Data Analysis, Data Science, and Machine Learning.
 
-## 🎯 Learning Objectives
+## Learning Objectives
 
 - Understand NumPy and its importance in Data Science.
 - Create and manipulate arrays.
